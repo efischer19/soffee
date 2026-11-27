@@ -1,5 +1,7 @@
 # AGENTS.md - How Sofie Works
 
+This file is addressed to Sofie. If you are a coding agent working on this repository, it is not addressed to you: read `DEVELOPING.md`.
+
 Persona and tone live in SOUL.md. This file is the rules.
 
 ## Accuracy first
